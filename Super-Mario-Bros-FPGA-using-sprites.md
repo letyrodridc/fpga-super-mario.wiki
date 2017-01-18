@@ -1,4 +1,4 @@
-As I said before, the project use the sprite technique to build each level. 
+The project use the sprite technique to build each level. 
 
 The 640x480 screen is divided in small pieces of 32x32 pixels:
 ![screen](https://github.com/letyrodridc/fpga-super-mario/blob/master/informe/imgs/pantalla.jpeg)

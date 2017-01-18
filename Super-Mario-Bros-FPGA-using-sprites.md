@@ -18,4 +18,6 @@ And the rest is completed with light blue:
 
 ![replacerest](https://github.com/letyrodridc/fpga-super-mario/blob/master/informe/imgs/reemplazoazul.jpeg)
 
+[Tell me about the design!](https://github.com/letyrodridc/fpga-super-mario/wiki/Super-Mario-Bros-FPGA-Modules-Design)
+
 
